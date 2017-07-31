@@ -1,4 +1,4 @@
-* Linux: [Changes to python invoking of googletest lit tests](https://llvm.googlesource.com/llvm/+/2c420717ff9ce931dd9ac120e0f7c66a2131be55) broke the build, and other upstream bots as well. [Path author is aware](https://reviews.llvm.org/D35909#824162)
+* Linux: Green
 * Mac
   * JSC
     * JSC build failures are now treated as warnings
