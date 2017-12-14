@@ -1,4 +1,4 @@
-* Linux: Green
+* Linux: Emscripten's JS runner for wasm does not exit properly in d8: https://bugs.chromium.org/p/v8/issues/detail?id=7212
 * Mac
   * JSC
     * JSC build failures are now treated as warnings
