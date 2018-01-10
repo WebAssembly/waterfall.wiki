@@ -1,5 +1,4 @@
 * Linux: Green
 * Mac
-  * JSC
-    * JSC build failures are now treated as warnings
+  * JSC build failures are still treated as warnings
 * Windows: Green
